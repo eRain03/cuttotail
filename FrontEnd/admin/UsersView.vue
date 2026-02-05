@@ -1,12 +1,12 @@
 <script setup>
 import { ref, onMounted } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
 const users = ref([])
 const loading = ref(true)
 const selectedUser = ref(null) // 当前查看详情的用户
 const showDetailModal = ref(false)
 
-const API_BASE = 'http://localhost:8000' // 记得改为你的域名
 
 // 加载用户列表
 const loadUsers = async () => {

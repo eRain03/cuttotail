@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 const notifications = ref([])
@@ -14,7 +15,7 @@ onMounted(async () => {
   }
 
   try {
-    const res = await fetch('http://localhost:8000/api/notifications', {
+    const res = await fetch(`${API_BASE}/api/notifications`, {
       headers: { 'Authorization': `Bearer ${token}` }
     })
     notifications.value = await res.json()

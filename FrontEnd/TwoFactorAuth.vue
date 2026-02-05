@@ -1,5 +1,6 @@
 <script setup>
 import { ref, watch } from 'vue'
+import { API_BASE } from './utils_api_base'
 
 const props = defineProps({
   show: {
@@ -21,7 +22,6 @@ const codeSent = ref(false)
 const errorMsg = ref('')
 const countdown = ref(0)
 
-const API_BASE = 'http://127.0.0.1:8000'
 
 // Watch show status, reset state
 watch(() => props.show, (newVal) => {

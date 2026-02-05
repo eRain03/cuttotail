@@ -1,10 +1,10 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
 const activeTab = ref('supply') // 'supply' | 'demand'
 const listings = ref({ supply: [], demand: [] })
 const loading = ref(true)
-const API_BASE = 'http://localhost:8000' // 记得确认你的 IP
 
 // 加载数据
 const loadData = async () => {

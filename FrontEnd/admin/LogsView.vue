@@ -1,10 +1,10 @@
 <script setup>
 import { ref, onMounted, nextTick } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
 const logs = ref([])
 const loading = ref(true)
 const logContainer = ref(null)
-const API_BASE = 'http://localhost:8000'
 
 const fetchLogs = async () => {
   const token = localStorage.getItem('token')

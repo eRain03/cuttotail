@@ -1,6 +1,7 @@
 <script setup>
 import { ref, reactive } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 const isRegister = ref(false) // 默认为登录模式
@@ -21,7 +22,6 @@ const form = reactive({
   ie: ''     // IE
 })
 
-const API_BASE = 'http://localhost:8000' // 记得换成你的 VPS 地址
 
 const handleAuth = async () => {
   msg.value = ''

@@ -1,9 +1,9 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
-const API_BASE = 'http://localhost:8000'
 
 const contracts = ref([])
 const loading = ref(false)

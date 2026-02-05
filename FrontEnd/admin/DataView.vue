@@ -1,5 +1,6 @@
 <script setup>
 import { ref, onMounted } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
 const loading = ref(true)
 const breeds = ref([])
@@ -10,7 +11,6 @@ const newCity = ref({ state: '', name: '' })
 // 巴西州列表 (硬编码即可，州通常不会变)
 const states = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"]
 
-const API_BASE = 'http://localhost:8000'
 
 // 加载数据
 const loadData = async () => {
