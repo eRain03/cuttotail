@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
-const API_BASE = 'http://127.0.0.1:8000'
 const loading = ref(false)
 const saving = ref(false)
 const testing = ref(false)

@@ -1,9 +1,9 @@
 <script setup>
 import { reactive, ref, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
-const API_BASE = 'http://127.0.0.1:8000'
 
 // 1. ????
 const breeds = [

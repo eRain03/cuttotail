@@ -1,6 +1,7 @@
 <script setup>
 import { reactive, ref, onMounted, watch, computed } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 
@@ -41,7 +42,7 @@ onMounted(async () => {
   try {
     const [resIBGE, resRefs] = await Promise.all([
       fetch('https://servicodados.ibge.gov.br/api/v1/localidades/estados'),
-      fetch('http://localhost:8000/api/system/references') // 你的API
+      fetch(`${API_BASE}/api/system/references`) // 你的API
     ])
 
     const dataIBGE = await resIBGE.json()
@@ -130,7 +131,7 @@ const submitForm = async () => {
       contact: form.contact
     }
 
-    const response = await fetch('http://localhost:8000/api/buyer', {
+    const response = await fetch(`${API_BASE}/api/buyer`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

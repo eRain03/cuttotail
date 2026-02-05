@@ -1,5 +1,6 @@
 ﻿<script setup>
 import { ref, onMounted } from 'vue'
+import { API_BASE } from '../utils_api_base'
 
 // 定义数据结构，包含 recent_activity
 const stats = ref({
@@ -12,7 +13,6 @@ const loading = ref(true)
 
 // 记得把 IP 换成你的 VPS 地址/域名
 
-const API_BASE = 'http://127.0.0.1:8000'
 
 onMounted(async () => {
   const token = localStorage.getItem('token')

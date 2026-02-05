@@ -1,10 +1,10 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 const route = useRoute()
-const API_BASE = 'http://localhost:8000'
 
 const listingId = route.params.id
 const listing = ref(null)

@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue'
+import { API_BASE } from './utils_api_base'
 
-const API_BASE = 'http://localhost:8000'
 
 const emit = defineEmits(['verified', 'close'])
 const props = defineProps({

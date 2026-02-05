@@ -2,6 +2,7 @@
 import { ref, onMounted, reactive, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import VerificationModal from './VerificationModal.vue'  // ✅ 导入2FA验证组件
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 const isLoggedIn = ref(false)
@@ -108,7 +109,6 @@ const show2FAModal = ref(false)
 const pending2FAAction = ref(null)
 const pending2FAData = ref(null)
 
-const API_BASE = 'http://127.0.0.1:8000'
 
 // 计算未读消息
 const unreadCount = computed(() => {

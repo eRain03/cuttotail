@@ -1,11 +1,11 @@
 <script setup>
 import { ref, onMounted, computed, reactive } from 'vue'
 import { useRouter } from 'vue-router'
+import { API_BASE } from './utils_api_base'
 
 const router = useRouter()
 const listings = ref([]) // 只存 Supply (牛源)
 const loading = ref(true)
-const API_BASE = 'http://localhost:8000'
 
 // 筛选状态
 const filters = reactive({
