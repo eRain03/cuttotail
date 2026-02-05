@@ -1,0 +1,59 @@
+[
+    {
+        "batch_number": 1,
+        "quantity": 10,
+        "total_weight": 50.0,
+        "timestamp": "2025-12-14T23:36:11.299114",
+        "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3"
+    },
+    {
+        "batch_number": 2,
+        "quantity": 10,
+        "total_weight": 50.0,
+        "timestamp": "2025-12-14T23:36:15.309401",
+        "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3"
+    },
+    {
+        "batch_number": 3,
+        "quantity": 5,
+        "total_weight": 5000.0,
+        "timestamp": "2025-12-14T23:38:42.175709",
+        "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3"
+    },
+    {
+        "batch_number": 4,
+        "quantity": 5,
+        "total_weight": 12000.0,
+        "timestamp": "2026-01-31T21:19:12.116509",
+        "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3"
+    },
+    {
+        "batch_number": 5,
+        "quantity": 20,
+        "total_weight": 233333.0,
+        "timestamp": "2026-01-31T21:19:19.903999",
+        "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3"
+    },
+    {
+        "batch_number": 1,
+        "quantity": 5,
+        "total_weight": 2500.0,
+        "timestamp": "2026-01-31T21:36:29.222309",
+        "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+        "recorded_by": "Nathan",
+        "recorded_at": 1769866589.2222648,
+        "proposal_id": "dc464138-505a-49ae-b661-3122f048c2c9",
+        "buyer_id": "Finch"
+    },
+    {
+        "batch_number": 2,
+        "quantity": 40,
+        "total_weight": 2500.0,
+        "timestamp": "2026-01-31T21:36:41.409872",
+        "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+        "recorded_by": "Nathan",
+        "recorded_at": 1769866601.4098234,
+        "proposal_id": "dc464138-505a-49ae-b661-3122f048c2c9",
+        "buyer_id": "Finch"
+    }
+]

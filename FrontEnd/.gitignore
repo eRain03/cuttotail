@@ -1,0 +1,6 @@
+﻿node_modules/
+dist/
+_frontend_backup/
+_backup_before_api_change/
+.env
+.env.*

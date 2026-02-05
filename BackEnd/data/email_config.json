@@ -1,0 +1,7 @@
+{
+  "smtp_server": "smtp.126.com",
+  "smtp_port": 465,
+  "smtp_login": "xinccp@126.com",
+  "smtp_password": "ZSrv7U36s3CyxaU2",
+  "sender_name": "Cattle Match System"
+}

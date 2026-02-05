@@ -1,0 +1,191 @@
+[
+    {
+        "id": "44dfc6b8-980a-4d07-8a84-19a31ebd13ad",
+        "user_id": "DJ",
+        "message": "New Offer: R$ 50000.0",
+        "details": {
+            "id": "bc4d11c3-089c-4dfb-9b8d-64f5670ae6b7",
+            "supply_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3",
+            "buyer_id": "123",
+            "buyer_contact": "123",
+            "price_offer": 50000.0,
+            "message": "I am interested in your 50x Aberdeen Angus.",
+            "status": "PENDING",
+            "timestamp": 1765394736.166479
+        },
+        "timestamp": 1765394736.1671917,
+        "read": false
+    },
+    {
+        "id": "9011fd83-dbcf-415a-9b9f-ed8ed9fa5750",
+        "user_id": "123",
+        "message": "Offer Accepted! Pay fee to lock.",
+        "details": {
+            "id": "bc4d11c3-089c-4dfb-9b8d-64f5670ae6b7",
+            "supply_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3",
+            "buyer_id": "123",
+            "buyer_contact": "123",
+            "price_offer": 50000.0,
+            "message": "I am interested in your 50x Aberdeen Angus.",
+            "status": "ACCEPTED",
+            "timestamp": 1765394736.166479
+        },
+        "timestamp": 1765394747.0438452,
+        "read": false
+    },
+    {
+        "id": "19f4acdd-3890-469c-ad7c-7327310ab7b4",
+        "user_id": "DJ",
+        "message": "Deal Closed! Buyer paid fee.",
+        "details": {
+            "id": "bc4d11c3-089c-4dfb-9b8d-64f5670ae6b7",
+            "supply_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3",
+            "buyer_id": "123",
+            "buyer_contact": "123",
+            "price_offer": 50000.0,
+            "message": "I am interested in your 50x Aberdeen Angus.",
+            "status": "PAID",
+            "timestamp": 1765394736.166479
+        },
+        "timestamp": 1765394756.447837,
+        "read": false
+    },
+    {
+        "id": "e9b24d4c-8aa0-4dc7-b6fb-96d0ca869825",
+        "user_id": "DJ",
+        "message": "Weighing completed for listing #1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3",
+        "details": {
+            "listing_id": "1bd4713c-e93f-41e0-9e7c-cdd17f4bd1f3",
+            "total_weighed": 50
+        },
+        "timestamp": 1769865559.9042444,
+        "read": false
+    },
+    {
+        "id": "078a54a9-037b-4429-ab40-928edc49b9ed",
+        "user_id": "Nathan",
+        "message": "New Offer: R$ 120,000.00",
+        "details": {
+            "id": "dc464138-505a-49ae-b661-3122f048c2c9",
+            "supply_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "buyer_id": "Finch",
+            "buyer_contact": "Unknown",
+            "price_offer": 120000.0,
+            "message": "I am interested in your 45x Aberdeen Angus.",
+            "loading_date": "2026-01-31",
+            "conditions": "hi",
+            "price_per_arroba": null,
+            "total_arrobas_offered": null,
+            "deposit_percentage": 10.0,
+            "deposit_amount": 12000.0,
+            "use_net_weight": false,
+            "status": "PENDING",
+            "timestamp": 1769866490.7848043
+        },
+        "timestamp": 1769866490.7851112,
+        "read": false
+    },
+    {
+        "id": "8cbb90f1-b398-4674-9b04-13839fd585ee",
+        "user_id": "Finch",
+        "message": "Offer Accepted! Pay reservation deposit to lock the deal.",
+        "details": {
+            "id": "dc464138-505a-49ae-b661-3122f048c2c9",
+            "supply_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "buyer_id": "Finch",
+            "buyer_contact": "Unknown",
+            "price_offer": 120000.0,
+            "message": "I am interested in your 45x Aberdeen Angus.",
+            "loading_date": "2026-01-31",
+            "conditions": "hi",
+            "price_per_arroba": null,
+            "total_arrobas_offered": null,
+            "deposit_percentage": 10.0,
+            "deposit_amount": 12000.0,
+            "use_net_weight": false,
+            "status": "ACCEPTED",
+            "timestamp": 1769866490.7848043
+        },
+        "timestamp": 1769866514.8966126,
+        "read": false
+    },
+    {
+        "id": "4186ff20-3273-4ebc-a661-0f56f2ab132d",
+        "user_id": "Nathan",
+        "message": "Reservation deposit received: R$ 12,000.00",
+        "details": {
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "proposal_id": "dc464138-505a-49ae-b661-3122f048c2c9",
+            "deposit_amount": 12000.0,
+            "next_action": "Start weighing"
+        },
+        "timestamp": 1769866568.6294448,
+        "read": false
+    },
+    {
+        "id": "e8bf62df-8614-46b7-87c8-2fef8d968f4b",
+        "user_id": "Nathan",
+        "message": "Weighing completed for listing #4565d630-241e-4a29-998a-922f8ab77788",
+        "details": {
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "total_weighed": 45
+        },
+        "timestamp": 1769866601.4101071,
+        "read": false
+    },
+    {
+        "id": "04d2746f-cc9c-49c4-9d04-8d9ac8b31e45",
+        "user_id": "Finch",
+        "message": "Final payment required: R$ 570,400.00",
+        "details": {
+            "transaction_id": "d4a1c54d-1baa-42ba-bc0f-886ce6b8bb5c",
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "final_amount": 570400.0,
+            "gross_amount": 624000.0,
+            "action": "pay_final_payment"
+        },
+        "timestamp": 1769866630.3085096,
+        "read": false
+    },
+    {
+        "id": "bb927319-ef57-442a-bccd-a2351c83acde",
+        "user_id": "Nathan",
+        "message": "Final payment received: R$ 570400.00. Please confirm receipt.",
+        "details": {
+            "transaction_id": "d4a1c54d-1baa-42ba-bc0f-886ce6b8bb5c",
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "final_amount": 570400.0,
+            "action": "confirm_payment"
+        },
+        "timestamp": 1769866688.8398638,
+        "read": false
+    },
+    {
+        "id": "2bfe2414-738e-4799-b848-3fcc7b06ac0e",
+        "user_id": "Finch",
+        "message": "Final payment required: R$ 570,067.00",
+        "details": {
+            "transaction_id": "50a2fdc6-fe58-4ccc-9394-60dbf493eda6",
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "final_amount": 570067.0,
+            "gross_amount": 624000.0,
+            "action": "pay_final_payment"
+        },
+        "timestamp": 1769867422.5188622,
+        "read": false
+    },
+    {
+        "id": "060f8195-5819-47dc-9bc3-996d77798637",
+        "user_id": "Finch",
+        "message": "Final payment required: R$ 582,400.00",
+        "details": {
+            "transaction_id": "871a132c-e3d8-4512-b16c-1a88234a6d8c",
+            "listing_id": "4565d630-241e-4a29-998a-922f8ab77788",
+            "final_amount": 582400.0,
+            "gross_amount": 624000.0,
+            "action": "pay_final_payment"
+        },
+        "timestamp": 1769867763.101364,
+        "read": false
+    }
+]

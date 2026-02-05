@@ -1,0 +1,40 @@
+[
+    {
+        "targets": [
+            {
+                "state": "AC",
+                "city": "Acrelândia"
+            }
+        ],
+        "race": "Any",
+        "ageMin": 12,
+        "ageMax": 12,
+        "sex": "Any",
+        "quantity": 12,
+        "contact": "12",
+        "max_price_per_arroba": null,
+        "preferred_weight_type": "live",
+        "id": "116f2ade-1080-4ab4-ba5f-7c535787fada",
+        "timestamp": 1769863459.7526462,
+        "owner_id": "123"
+    },
+    {
+        "targets": [
+            {
+                "state": "AC",
+                "city": "Acrelândia"
+            }
+        ],
+        "race": "Any",
+        "ageMin": 222,
+        "ageMax": 222,
+        "sex": "Any",
+        "quantity": 222,
+        "contact": "1222",
+        "max_price_per_arroba": null,
+        "preferred_weight_type": "live",
+        "id": "fc973f59-cbb6-40ea-bb61-6851214e3559",
+        "timestamp": 1769863485.421289,
+        "owner_id": "123"
+    }
+]
